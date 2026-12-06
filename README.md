@@ -8,7 +8,7 @@ The design utilizes binary pointers for memory addressing, Gray code pointers fo
 
 ## Architecture Block Diagram
 
-![Asynchronous FIFO Architecture](async_fifo_architecture.webp)
+<img width="1024" height="578" alt="async_fifo" src="https://github.com/user-attachments/assets/e54dd9ef-ec1f-4083-8505-bc1c666ee1e8" />
 
 *Image Source: VLSI Verify*
 
